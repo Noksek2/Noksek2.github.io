@@ -15,6 +15,9 @@ a:hover{
  background-color:#eee;
  text-decoration:underline;
 }
+p {
+  line-height: 150%;
+}
 ul li {
  margin:5px;
 }
