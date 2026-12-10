@@ -1,22 +1,24 @@
-body{
+body {
   margin:0px;
   min-height: 100vh;
   display:flex;
   flex-direction: column;
+  line-height: 150%;
 }
-h1{
+h1 {
   text-decoration:underline;
 }
-a{
+a {
   color: #333;
   text-decoration:underline;
 }
-a:hover{
+a:hover {
  background-color:#eee;
  text-decoration:underline;
 }
-p {
-  line-height: 150%;
+ul,ol {
+	padding:0px;
+	padding-left:20px;
 }
 ul li {
  margin:5px;
@@ -24,7 +26,7 @@ ul li {
 ol li {
  margin:5px;
 }
-div.box_page_body{
+div.box_page_body {
  margin:10px;
  margin-left:30px;
 }
@@ -52,7 +54,7 @@ table th {
 	padding : 10px;
 	background-color : #eee;
 }
-table tr:hover{
+table tr:hover {
 	background-color : #eee;
 }
 table td {
